@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | NJ Hub Creative Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        
+        .amber-glow { text-shadow: 0 0 25px rgba(245, 158, 11, 0.7); }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #f59e0b 0%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-blur {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Hero Section - Using a modern workspace visual */
+        .hero-services {
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.85)), 
+                        url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover; 
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .detail-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .detail-card:hover {
+            transform: translateY(-12px);
+            border-color: #f59e0b;
+            box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <!-- Navigation (Consistent Branding) -->
+    <nav class="fixed w-full z-50 nav-blur">
+        <div class="max-w-7xl mx-auto px-6 h-32 flex items-center justify-between">
+            <div class="flex items-center">
+                <a href="index.html">
+                    <svg width="220" height="80" viewBox="0 0 220 80" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="35" cy="40" rx="32" ry="18" fill="none" stroke="#f59e0b" stroke-width="3" opacity="0.6" transform="rotate(-15, 35, 40)"/>
+                        <path d="M35 15C28 15 22 21 22 28C22 33 25 36 27 38L27 45C27 46 28 47 29 47L41 47C42 47 43 46 43 45L43 38C45 36 48 33 48 28C48 21 42 15 35 15Z" fill="#f59e0b"/>
+                        <rect x="30" y="48" width="10" height="3" rx="1" fill="#94a3b8"/>
+                        <text x="65" y="52" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#f59e0b">NJ</text>
+                        <text x="115" y="52" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#ffffff">HUB</text>
+                    </svg>
+                </a>
+            </div>
+            <div class="hidden md:flex space-x-12 font-black text-slate-200 uppercase tracking-widest text-[11px]">
+                <a href="index.html" class="hover:text-amber-500 transition">Home</a>
+                <a href="about.html" class="hover:text-amber-500 transition">About</a>
+                <a href="services.html" class="text-amber-500">Services</a>
+                <a href="contact.html" class="hover:text-amber-500 transition">Contact</a>
+            </div>
+            <a href="contact.html" class="bg-amber-500 text-slate-950 px-10 py-4 rounded-2xl font-black hover:bg-amber-400 transition shadow-2xl text-xs uppercase tracking-tighter">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-services min-h-[60vh] flex items-center justify-center pt-32 text-center">
+        <div class="max-w-7xl mx-auto px-6">
+            <span class="inline-block py-2 px-6 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-400 text-sm font-black tracking-widest uppercase mb-8 amber-glow">
+                Elite Solutions
+            </span>
+            <h1 class="text-6xl md:text-9xl font-black mb-6 text-white tracking-tighter leading-none">
+                Our <span class="gradient-text italic">Expertise.</span>
+            </h1>
+            <p class="text-xl md:text-3xl text-slate-200 max-w-4xl mx-auto font-semibold leading-relaxed">
+                Industrial-strength strategy meeting limitless creative brilliance across four core disciplines.
+            </p>
+        </div>
+    </section>
+
+    <!-- Detailed Services Grid -->
+    <section class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                
+                <!-- Bookkeeping Detail -->
+                <div class="detail-card p-12 rounded-[4rem] bg-slate-50 border-2 border-transparent">
+                    <div class="w-20 h-20 bg-white rounded-3xl flex items-center justify-center mb-10 text-amber-600 shadow-xl">
+                        <i data-lucide="bar-chart-big" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-4xl font-black mb-6 text-slate-900">Bookkeeping</h3>
+                    <p class="text-slate-500 text-xl leading-relaxed mb-8 font-medium">
+                        Precision financial infrastructure designed for high-growth enterprises. We move beyond basic entries to provide strategic financial clarity.
+                    </p>
+                    <ul class="space-y-4 text-slate-700 font-bold">
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Monthly Financial Reporting</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Tax Compliance & Strategy</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Accounts Payable/Receivable</span></li>
+                    </ul>
+                </div>
+
+                <!-- Ghost Writing Detail -->
+                <div class="detail-card p-12 rounded-[4rem] bg-slate-50 border-2 border-transparent">
+                    <div class="w-20 h-20 bg-white rounded-3xl flex items-center justify-center mb-10 text-amber-600 shadow-xl">
+                        <i data-lucide="feather" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-4xl font-black mb-6 text-slate-900">Ghost Writing</h3>
+                    <p class="text-slate-500 text-xl leading-relaxed mb-8 font-medium">
+                        Masterful storytelling that establishes your brand as an industry authority without you lifting a pen.
+                    </p>
+                    <ul class="space-y-4 text-slate-700 font-bold">
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Thought Leadership Articles</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Corporate Whitepapers</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Brand Narrative Development</span></li>
+                    </ul>
+                </div>
+
+                <!-- Graphic Design Detail -->
+                <div class="detail-card p-12 rounded-[4rem] bg-slate-50 border-2 border-transparent">
+                    <div class="w-20 h-20 bg-white rounded-3xl flex items-center justify-center mb-10 text-amber-600 shadow-xl">
+                        <i data-lucide="palette" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-4xl font-black mb-6 text-slate-900">Graphic Design</h3>
+                    <p class="text-slate-500 text-xl leading-relaxed mb-8 font-medium">
+                        High-fidelity visuals designed to convert. We build visual identities that command attention in crowded markets.
+                    </p>
+                    <ul class="space-y-4 text-slate-700 font-bold">
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>UI/UX Interface Design</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Brand Identity & Logos</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Marketing Asset Creation</span></li>
+                    </ul>
+                </div>
+
+                <!-- Web Development Detail -->
+                <div class="detail-card p-12 rounded-[4rem] bg-slate-50 border-2 border-transparent">
+                    <div class="w-20 h-20 bg-white rounded-3xl flex items-center justify-center mb-10 text-amber-600 shadow-xl">
+                        <i data-lucide="terminal" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-4xl font-black mb-6 text-slate-900">Web Dev</h3>
+                    <p class="text-slate-500 text-xl leading-relaxed mb-8 font-medium">
+                        Custom, performance-optimized digital platforms. We build the architecture that powers your digital future.
+                    </p>
+                    <ul class="space-y-4 text-slate-700 font-bold">
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Full-Stack Applications</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>Responsive E-Commerce</span></li>
+                        <li class="flex items-center space-x-3"><i data-lucide="check" class="text-amber-500"></i> <span>API & Database Integration</span></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-24 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <div class="mb-10 md:mb-0 transform scale-125">
+                 <svg width="220" height="80" viewBox="0 0 220 80" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="35" cy="40" rx="32" ry="18" fill="none" stroke="#f59e0b" stroke-width="3" opacity="0.6" transform="rotate(-15, 35, 40)"/>
+                    <path d="M35 15C28 15 22 21 22 28C22 33 25 36 27 38L27 45C27 46 28 47 29 47L41 47C42 47 43 46 43 45L43 38C45 36 48 33 48 28C48 21 42 15 35 15Z" fill="#f59e0b"/>
+                    <text x="65" y="52" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#f59e0b">NJ</text>
+                    <text x="115" y="52" font-family="Inter, sans-serif" font-weight="900" font-size="34" fill="#ffffff">HUB</text>
+                </svg>
+            </div>
+            <div class="text-slate-600 text-sm font-black uppercase tracking-[0.5em]">
+                &copy; 2024 NJ HUB CREATIVE AGENCY.
+            </div>
+        </div>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
